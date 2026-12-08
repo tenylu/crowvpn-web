@@ -56,11 +56,11 @@ const footerGroups = [
   {
     title: "帮助",
     links: [
-      { href: "https://docs.crowmesh.com/", label: "使用教程", external: true },
-      { href: "https://docs.crowmesh.com/client/about", label: "官方客户端", external: true },
-      { href: "https://docs.crowmesh.com/troubleshooting/connection-issues", label: "连接问题处理", external: true },
-      { href: "https://docs.crowmesh.com/faq/plans", label: "套餐相关 FAQ", external: true },
-      { href: "https://docs.crowmesh.com/faq/refund", label: "退款说明", external: true },
+      { href: "https://docs.crowvps.com/", label: "使用教程", external: true },
+      { href: "https://docs.crowvps.com/client/about", label: "官方客户端", external: true },
+      { href: "https://docs.crowvps.com/troubleshooting/connection-issues", label: "连接问题处理", external: true },
+      { href: "https://docs.crowvps.com/faq/plans", label: "套餐相关 FAQ", external: true },
+      { href: "https://docs.crowvps.com/faq/refund", label: "退款说明", external: true },
     ],
   },
   {
@@ -69,7 +69,7 @@ const footerGroups = [
       { href: "/about", label: "关于我们" },
       { href: "/testimonials", label: "用户评价" },
       { href: "https://crowvpn.com", label: "客户中心", external: true },
-      { href: "https://docs.crowmesh.com/faq/other-issues", label: "技术支持", external: true },
+      { href: "https://docs.crowvps.com/faq/other-issues", label: "技术支持", external: true },
     ],
   },
 ];

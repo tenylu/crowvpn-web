@@ -1,4 +1,4 @@
-const DEFAULT_USER_BASE_URL = "https://login.crowmesh.com";
+const DEFAULT_USER_BASE_URL = "https://user.crowvps.com";
 
 const allowedPeriods = new Set(["month", "quarter", "half_year", "year", "two_year", "three_year"]);
 

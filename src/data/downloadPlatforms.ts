@@ -4,9 +4,9 @@ export const CROWVPN_CLIENT_HOME = "https://crowvpn.com";
 /** 用户中心登录（与结账 redirect 同源） */
 export const CROWMESH_USER_LOGIN_URL = "/go/login";
 
-export const IOS_DOWNLOAD_URL = "https://login.crowmesh.com/";
+export const IOS_DOWNLOAD_URL = "https://user.crowvps.com/";
 
-export const IOS_TUTORIAL_URL = "https://docs.crowmesh.com/client/ios-download";
+export const IOS_TUTORIAL_URL = "https://docs.crowvps.com/client/ios-download";
 
 export const DOWNLOAD_PLATFORMS_SECTION_ID = "download-platforms";
 

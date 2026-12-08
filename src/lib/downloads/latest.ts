@@ -1,4 +1,4 @@
-const DOWNLOAD_BASE_URL = "https://cloud.crowmesh.com";
+const DOWNLOAD_BASE_URL = "https://cloud.crowvps.com";
 const LATEST_YML_URL = `${DOWNLOAD_BASE_URL}/latest.yml`;
 const ANDROID_DOWNLOAD_BASE_URL = `${DOWNLOAD_BASE_URL}/android`;
 const ANDROID_VERSION_JSON_URL = `${ANDROID_DOWNLOAD_BASE_URL}/version.json`;
